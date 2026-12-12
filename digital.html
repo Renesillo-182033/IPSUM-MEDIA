@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital — IPSUM Media</title>
+    <link rel="icon" type="image/png" href="./public/favicon.png" />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a href="index.html" class="logo">IPSUM MEDIA</a>
+
+      <nav id="main-nav">
+        <a href="index.html">INICIO</a>
+        <a href="digital.html" class="active">DIGITAL</a>
+        <a href="impresos.html">IMPRESOS</a>
+        <a href="eventos.html">EVENTOS</a>
+        <a href="patrocinios.html">PATROCINIOS</a>
+        <a href="contacto.html">CONTACTO</a>
+      </nav>
+
+      <button type="button" class="menu-button" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main>
+      <section id="digital" class="content-section digital-section">
+        <div class="section-intro">
+          <div>
+            <p class="eyebrow" style="color: var(--purple)">01 · DIGITAL</p>
+            <h2>Digital</h2>
+          </div>
+          <p class="section-copy">
+            Impulsamos tu presencia en línea con estrategia, contenido visual, desarrollo web y software a la medida.
+          </p>
+        </div>
+
+        <div class="section-layout">
+          <div class="service-list">
+            <div class="service-row"><span>01</span><strong>Redes sociales y promociones</strong><svg viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7" /></svg></div>
+            <div class="service-row"><span>02</span><strong>Diseño de páginas web</strong><svg viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7" /></svg></div>
+            <div class="service-row"><span>03</span><strong>Desarrollo de páginas web</strong><svg viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7" /></svg></div>
+            <div class="service-row"><span>04</span><strong>E-commerce</strong><svg viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7" /></svg></div>
+            <div class="service-row"><span>05</span><strong>Apps y desarrollo de software</strong><svg viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7" /></svg></div>
+            <div class="service-row"><span>06</span><strong>Diseño de software / UI</strong><svg viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7" /></svg></div>
+            <div class="service-row"><span>07</span><strong>Edición de video y branding</strong><svg viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7" /></svg></div>
+          </div>
+
+          <div class="gallery-grid">
+            <button type="button" class="gallery-item gallery-tall" data-src="./assets/ipsum-editorial.png" data-title="Estrategia y Feed de Instagram" data-tag="Digital">
+              <img src="./assets/ipsum-editorial.png" alt="Redes sociales" />
+              <span class="gallery-shade"></span>
+              <span class="gallery-plus">+</span>
+              <span class="gallery-meta"><span class="tag" style="color: var(--purple)">Redes</span><strong>Feed y promociones</strong></span>
+            </button>
+            <button type="button" class="gallery-item gallery-wide" data-src="./assets/ipsum-editorial.png" data-title="Diseño y Desarrollo Web" data-tag="Digital">
+              <img src="./assets/ipsum-editorial.png" alt="Desarrollo web" />
+              <span class="gallery-shade"></span>
+              <span class="gallery-plus">+</span>
+              <span class="gallery-meta"><span class="tag" style="color: var(--purple)">Web</span><strong>Sitios y E-commerce</strong></span>
+            </button>
+            <button type="button" class="gallery-item" data-src="./assets/ipsum-editorial.png" data-title="Aplicaciones y Software" data-tag="Digital">
+              <img src="./assets/ipsum-editorial.png" alt="Software" />
+              <span class="gallery-shade"></span>
+              <span class="gallery-plus">+</span>
+              <span class="gallery-meta"><span class="tag" style="color: var(--purple)">Apps</span><strong>Software a medida</strong></span>
+            </button>
+            <button type="button" class="gallery-item" data-src="./assets/ipsum-editorial.png" data-title="Branding Digital" data-tag="Digital">
+              <img src="./assets/ipsum-editorial.png" alt="Branding" />
+              <span class="gallery-shade"></span>
+              <span class="gallery-plus">+</span>
+              <span class="gallery-meta"><span class="tag" style="color: var(--purple)">Branding</span><strong>Identidad visual</strong></span>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <a href="index.html" class="logo footer-logo">IPSUM MEDIA</a>
+      <p>Innovamos, imprimimos e impactamos</p>
+      <span>© 2026 IPSUM MEDIA</span>
+    </footer>
+
+    <div class="lightbox" id="lightbox" hidden>
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Cerrar vista ampliada">×</button>
+      <figure>
+        <img id="lightbox-img" src="" alt="" />
+        <figcaption>
+          <strong id="lightbox-title"></strong>
+          <span id="lightbox-tag"></span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <script src="./js/script.js"></script>
+  </body>
+</html>

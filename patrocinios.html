@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Patrocinios — IPSUM Media</title>
+    <link rel="icon" type="image/png" href="./public/favicon.png" />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a href="index.html" class="logo">IPSUM MEDIA</a>
+
+      <nav id="main-nav">
+        <a href="index.html">INICIO</a>
+        <a href="digital.html">DIGITAL</a>
+        <a href="impresos.html">IMPRESOS</a>
+        <a href="eventos.html">EVENTOS</a>
+        <a href="patrocinios.html" class="active">PATROCINIOS</a>
+        <a href="contacto.html">CONTACTO</a>
+      </nav>
+
+
+      <button type="button" class="menu-button" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main>
+      <!-- Galería de patrocinios realizados (para fotos de Instagram) -->
+      <section class="content-section" style="background: #fff9f2; padding-top: 90px; padding-bottom: 110px;">
+        <div class="section-intro">
+          <div>
+            <p class="eyebrow">04 · PATROCINIOS</p>
+            <h2 style="color: #541590">Galería de patrocinios</h2>
+          </div>
+          <p class="section-copy">
+            Momentos, eventos y colaboraciones donde hemos puesto nuestro granito de arena con diseño, imprenta y difusión.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <button type="button" class="gallery-item gallery-wide" data-src="./assets/ipsum-editorial.png" data-title="Evento patrocinado — IPSUM Media" data-tag="Patrocinio">
+            <img src="./assets/ipsum-editorial.png" alt="Evento patrocinado por IPSUM Media" />
+            <span class="gallery-shade"></span>
+            <span class="gallery-plus">+</span>
+            <span class="gallery-meta"><span class="tag" style="color: #e65100">Evento</span><strong>Nombre del evento o marca</strong></span>
+          </button>
+          <button type="button" class="gallery-item" data-src="./assets/ipsum-editorial.png" data-title="Apoyo con material impreso" data-tag="Patrocinio">
+            <img src="./assets/ipsum-editorial.png" alt="Material impreso patrocinado" />
+            <span class="gallery-shade"></span>
+            <span class="gallery-plus">+</span>
+            <span class="gallery-meta"><span class="tag" style="color: #541590">Impresos</span><strong>Colaboración local</strong></span>
+          </button>
+          <button type="button" class="gallery-item" data-src="./assets/ipsum-editorial.png" data-title="Difusión y presencia de marca" data-tag="Patrocinio">
+            <img src="./assets/ipsum-editorial.png" alt="Presencia de marca en evento" />
+            <span class="gallery-shade"></span>
+            <span class="gallery-plus">+</span>
+            <span class="gallery-meta"><span class="tag" style="color: #e65100">Difusión</span><strong>Apoyo en redes</strong></span>
+          </button>
+        </div>
+      </section>
+
+
+      <section id="patrocinios" class="sponsor-section">
+        <div class="sponsor-heading">
+          <p class="eyebrow" style="color: #e65100">NUESTRA HUELLA</p>
+          <h2>Proyectos que <em>impulsamos</em></h2>
+          <p>
+            En IPSUM Media creemos en apoyar el talento, los eventos y las iniciativas locales. Aquí compartimos algunas de las causas, marcas y celebraciones donde hemos participado como patrocinadores.
+          </p>
+          <a href="contacto.html" class="button button-light">Solicitar patrocinio</a>
+        </div>
+
+        <div class="sponsor-grid">
+          <div class="sponsor-card card-1">
+            <span>01</span>
+            <h3>EVENTOS LOCALES</h3>
+            <p>Participación y apoyo con impresos, lonas y presencia de marca en eventos de nuestra comunidad.</p>
+          </div>
+          <div class="sponsor-card card-2">
+            <span>02</span>
+            <h3>TORNEOS Y DEPORTE</h3>
+            <p>Aportación de diseño, kits, termos o señalización para equipos y competencias.</p>
+          </div>
+          <div class="sponsor-card card-3">
+            <span>03</span>
+            <h3>INICIATIVAS Y CAUSAS</h3>
+            <p>Respaldo creativo y difusión digital para proyectos sociales, culturales y escolares.</p>
+          </div>
+          <div class="sponsor-card card-4">
+            <span>04</span>
+            <h3>CREADORES Y MARCAS</h3>
+            <p>Colaboraciones especiales donde sumamos producción visual, stickers y material promocional.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <a href="index.html" class="logo footer-logo">IPSUM MEDIA</a>
+      <p>Innovamos, imprimimos e impactamos</p>
+      <span>© 2026 IPSUM MEDIA</span>
+    </footer>
+
+    <div class="lightbox" id="lightbox" hidden>
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Cerrar vista ampliada">×</button>
+      <figure>
+        <img id="lightbox-img" src="" alt="" />
+        <figcaption>
+          <strong id="lightbox-title"></strong>
+          <span id="lightbox-tag"></span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <script src="./js/script.js"></script>
+  </body>
+</html>
